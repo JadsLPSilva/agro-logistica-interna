@@ -1,7 +1,6 @@
 # Logística interna (Agro) — Rebalanceamento de estoque via GPS
 
-Projeto de **prova de conceito** (PoC) para redistribuir produtos entre filiais de uma empresa do agro no Mato Grosso,
-**aproveitando a frota já em movimento** (posições via GPS).
+Projeto para rebalancear estoques de insumos agrícolas entre filiais no Mato Grosso usando a localização em tempo real da frota (GPS) para reduzir custos e evitar faltas.
 
 *Este projeto nasceu de conversas com consultores do agro em Sinop, que enfrentam o desafio de redistribuir produtos entre filiais devido à falta ou má alocação de estoques. A proposta aqui é uma solução simples e rápida; uma possível evolução seria incorporar a demanda prevista a partir de fatores climáticos, como distribuição de chuvas ou períodos prolongados de seca.*
 

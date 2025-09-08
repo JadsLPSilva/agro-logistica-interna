@@ -1,0 +1,8 @@
+{
+  "avg_speed_kmh": 62.0,
+  "priorities": {
+    "carencia_order": "need_desc",
+    "source_order": "distance_to_dest_asc",
+    "vehicle_choice": "closest_to_source"
+  }
+}

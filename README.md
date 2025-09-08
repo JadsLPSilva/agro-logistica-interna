@@ -133,8 +133,7 @@ agro-logistica-interna/
 7. **Automação**
    - Cron/DAG: rodar diário às 06:00 (America/Cuiaba): atualizar clima → prever → gravar CSV.
    - Logar MAE/R² do último treino e importância de variáveis.
-
----
+```
 
 ## 📌 Author
 Jadson Lucas Portela Silva
